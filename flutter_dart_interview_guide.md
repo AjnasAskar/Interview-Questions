@@ -703,6 +703,25 @@ The senior-level principle is simple: **profile first, identify the bottleneck, 
 - Narrow rebuild scopes only when profiling shows that rebuilds are contributing to the problem.
 - Measure again after every meaningful optimisation.
 
+## Q40. What Is a Federated Plugin?
+
+This is where Flutter plugin architecture becomes interesting.
+
+Initially, imagine one package containing everything:
+
+battery_plugin/
+    lib/
+    android/
+    ios/
+    web/
+    macos/
+
+This is a traditional multi-platform plugin.
+
+But as the plugin grows, maintaining all platforms together becomes difficult.
+
+Flutter supports federated plugins, where implementations can live in separate packages.
+
 ---
 
 # Final Senior-Level Revision Checklist
