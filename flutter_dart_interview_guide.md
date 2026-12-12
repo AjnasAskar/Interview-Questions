@@ -709,12 +709,14 @@ This is where Flutter plugin architecture becomes interesting.
 
 Initially, imagine one package containing everything:
 
-battery_plugin/
+```text 
+  battery_plugin/
     lib/
     android/
     ios/
     web/
     macos/
+```    
 
 This is a traditional multi-platform plugin.
 
